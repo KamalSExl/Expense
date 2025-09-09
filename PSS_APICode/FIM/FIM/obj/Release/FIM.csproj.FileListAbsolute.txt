@@ -1,0 +1,7 @@
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.dll.config
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.dll
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.pdb
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Release\FIM.csproj.CoreCompileInputs.cache
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Release\FIM.csproj.CopyComplete
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Release\FIM.dll
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Release\FIM.pdb

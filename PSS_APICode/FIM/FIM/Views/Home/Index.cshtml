@@ -1,0 +1,95 @@
+﻿<header>
+    <div class="content-wrapper">
+        <div class="float-left">
+            <p class="site-title">
+                <a href="~/">ASP.NET Web API</a></p>
+        </div>
+    </div>
+</header>
+<div id="body">
+    <section class="featured">
+        <div class="content-wrapper">
+            <hgroup class="title">
+                <h1>Welcome to ASP.NET Web API!</h1>
+                <h2>Modify the code in this template to jump-start your ASP.NET Web API development.</h2>
+            </hgroup>
+            <p>
+                ASP.NET Web API allows you to expose your applications, data and services to the
+                web directly over HTTP.
+            </p>
+            <p>
+                To learn more about ASP.NET Web API visit
+                <a href="http://go.microsoft.com/fwlink/?LinkID=238195" title="ASP.NET Web API Website">http://asp.net/web-api</a>.
+                The page features <mark>videos, tutorials, and samples</mark> to help you get the most from ASP.NET Web API.
+                If you have any questions about ASP.NET Web API, visit
+                <a href="http://go.microsoft.com/fwlink/?LinkID=238196" title="ASP.NET Web API Forum">our forums</a>.
+            </p>
+        </div>
+    </section>
+    <section class="content-wrapper main-content clear-fix">
+        <h3>We suggest the following steps:</h3>
+        <ol class="round">
+            <li class="one">
+                <h5>Getting Started</h5>
+                ASP.NET Web API is a framework that makes it easy to build HTTP services that reach
+                a broad range of clients, including browsers and mobile devices. ASP.NET Web API
+                is an ideal platform for building RESTful applications on the .NET Framework.
+                <a href="http://go.microsoft.com/fwlink/?LinkId=245160">Learn more…</a>
+            </li>
+
+            <li class="two">
+                <h5>Add NuGet packages and jump-start your coding</h5>
+                NuGet makes it easy to install and update free libraries and tools.
+                <a href="http://go.microsoft.com/fwlink/?LinkId=245161">Learn more…</a>
+            </li>
+            <li class="three">
+                <h5>Find Web Hosting</h5>
+                You can easily find a web hosting company that offers the right mix of features
+                and price for your applications.
+                <a href="http://go.microsoft.com/fwlink/?LinkId=245164">Learn more…</a>
+
+                <form id="FormFeedback" method="get">
+                    <P> <label for="From_User_ID">From_User_ID:</label><input type="text" name="From_User_ID" /></P>
+                    <P> <label for="Ride_ID">Ride_ID:</label><input type="text" name="Ride_ID" /></P>
+                    <P> <label for="Rating">Rating:</label><input type="text" name="Rating" /></P>
+                    <P> <label for="Other_Comments">Other_Comments:</label><input type="text" name="Other_Comments" /></P>
+                     
+                  <p><input type="button" id="btnFormFeedback" value="getuser" /></p>
+                     <ul id="liFormFeedback"></ul>
+
+                  </form>
+            </li>
+        </ol>
+    </section>
+</div>
+<script type="text/javascript">
+        $(document).ready(function () {
+            //var usern = $("#txtUserID").val();
+            //var pass = $("#txtPass").val();
+            //$http({
+            //    method: 'GET',
+            //    url: 'http://172.16.5.7:4545/api/IsValidUser?userName=' + usern + '&Password=' + pass + '&DeviceId=66dd'
+            //}).then(function successCallback(response) {
+
+            //}, function errorCallback(response) {
+
+            //});
+            debugger;
+            $("#btnFormFeedback").click(function () {
+                $.ajax({
+                    url: '/carpool/api/MyRide/IsIAMOff?' + $("#fromiamoff").serialize(),
+                    type: 'GET',
+                    success: function (result) {
+                        $('#liiamoff').html('');
+                        $('#liiamoff').append('<li> User_ID : ' + value[0].User_ID + '</li>');
+                        //$('#PassengerList').append('<li> User_ID : ' + value[1].User_ID + '</li>');
+                        $('#liiamoff').append('<li> Error : ' + value[0].Error + '</li>');
+                        $('#liiamoff').append('<li> ExceptionMessage : ' + value[0].ExceptionMessage + '</li>');
+                        $('#liiamoff').append('<li> StackTrace :' + value[0].StackTrace + '</li>');
+                        $('#liiamoff').append('<li> StackTrace : ' + value[0].StackTrace + '</li>');
+                    }
+                });
+
+            });
+        });
+    </script>

@@ -1,0 +1,35 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: iExpense.Models.SaveExpenseBO
+// Assembly: iExpense, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: 2EC0B84A-0C2C-4F00-8015-931E9EAD67BF
+// Assembly location: C:\Kamal\WEB API\Production backup\iExpenseAPI\bin\iExpense.dll
+
+using System.Collections.Generic;
+
+namespace iExpense.Models
+{
+  public class SaveExpenseBO : CommonBO
+  {
+    public string User_ID { get; set; }
+
+    public string P_REPORT_NUMBER { get; set; }
+
+    public string P_DESCRIPTION { get; set; }
+
+    public string P_TASK_ID { get; set; }
+
+    public string P_FLEX_CONCATENATED { get; set; }
+
+    public string P_TASK_DESC { get; set; }
+
+    public string P_ATTRIBUTE1 { get; set; }
+
+    public string P_LOCATION_DESC { get; set; }
+
+    public string P_ATTRIBUTE10 { get; set; }
+
+    public string P_PROJECT_DESC { get; set; }
+
+    public List<SaveLineBO> SaveLineBOColl { get; set; }
+  }
+}

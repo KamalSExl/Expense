@@ -1,0 +1,467 @@
+C:\RSSSS\IExpense_New\IExpense_New\bin\IExpense_New.dll.config
+C:\RSSSS\IExpense_New\IExpense_New\bin\IExpense_New.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\IExpense_New.pdb
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\csc.exe
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\csc.exe.config
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\csc.rsp
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\csi.exe
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\csi.exe.config
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\csi.rsp
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Managed.Core.targets
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.AppContext.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Collections.Immutable.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Console.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Globalization.Calendars.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.IO.Compression.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.IO.FileSystem.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Net.Http.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Net.Sockets.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Reflection.Metadata.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.ValueTuple.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XmlDocument.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XPath.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\vbc.exe
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\vbc.exe.config
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\vbc.rsp
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\VBCSCompiler.exe
+C:\RSSSS\IExpense_New\IExpense_New\bin\roslyn\VBCSCompiler.exe.config
+C:\RSSSS\IExpense_New\IExpense_New\bin\AntiXssLibrary.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Antlr3.Runtime.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\HtmlSanitizationLibrary.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Core.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Extensions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Features.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.ObjectPool.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Options.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Primitives.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.WebEncoders.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Net.Http.Headers.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Web.Infrastructure.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Win32.Registry.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\Newtonsoft.Json.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Buffers.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Collections.Immutable.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.ComponentModel.Annotations.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.IO.FileSystem.AccessControl.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Memory.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Net.Http.Formatting.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Numerics.Vectors.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Reflection.Metadata.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Security.AccessControl.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Security.Cryptography.Xml.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Security.Permissions.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Security.Principal.Windows.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Text.Encodings.Web.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Helpers.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Http.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Http.WebHost.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Mvc.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Optimization.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Razor.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.WebPages.Deployment.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.WebPages.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.WebPages.Razor.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\WebGrease.dll
+C:\RSSSS\IExpense_New\IExpense_New\bin\AntiXssLibrary.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\HtmlSanitizationLibrary.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Core.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Extensions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Features.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.WebUtilities.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.ObjectPool.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Options.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Primitives.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Extensions.WebEncoders.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.Net.Http.Headers.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Buffers.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Collections.Immutable.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.IO.FileSystem.AccessControl.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Memory.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Numerics.Vectors.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Reflection.Metadata.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Security.AccessControl.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Security.Principal.Windows.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Text.Encodings.Web.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Newtonsoft.Json.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Net.Http.Formatting.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Helpers.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Http.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Http.WebHost.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Mvc.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Optimization.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.Razor.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.WebPages.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.WebPages.Deployment.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\System.Web.WebPages.Razor.xml
+C:\RSSSS\IExpense_New\IExpense_New\bin\Antlr3.Runtime.pdb
+C:\RSSSS\IExpense_New\IExpense_New\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\RSSSS\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.AssemblyReference.cache
+C:\RSSSS\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.CoreCompileInputs.cache
+C:\RSSSS\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.CopyComplete
+C:\RSSSS\IExpense_New\IExpense_New\obj\Debug\IExpense_New.dll
+C:\RSSSS\IExpense_New\IExpense_New\obj\Debug\IExpense_New.pdb
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.CoreCompileInputs.cache
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\IExpense_New.dll.config
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\IExpense_New.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\IExpense_New.pdb
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\csc.exe
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\csc.exe.config
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\csc.rsp
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\csi.exe
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\csi.exe.config
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\csi.rsp
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.AppContext.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Collections.Immutable.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Console.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Globalization.Calendars.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.IO.Compression.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.IO.FileSystem.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Net.Http.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Net.Sockets.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Reflection.Metadata.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.ValueTuple.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XPath.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\vbc.exe
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\vbc.exe.config
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\vbc.rsp
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\VBCSCompiler.exe
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\roslyn\VBCSCompiler.exe.config
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\AntiXssLibrary.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Antlr3.Runtime.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\HtmlSanitizationLibrary.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Features.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.ObjectPool.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Options.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Primitives.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.WebEncoders.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Net.Http.Headers.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Owin.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Web.Infrastructure.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Win32.Registry.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Newtonsoft.Json.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Owin.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Buffers.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.ComponentModel.Annotations.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Memory.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Net.Http.Formatting.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Numerics.Vectors.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Security.Cryptography.Xml.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Security.Permissions.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Text.Encodings.Web.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Helpers.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Http.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Http.WebHost.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Mvc.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Optimization.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Razor.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.WebPages.Deployment.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.WebPages.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.WebPages.Razor.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\WebGrease.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\AntiXssLibrary.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\HtmlSanitizationLibrary.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Core.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Text.Encodings.Web.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Extensions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Features.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.WebUtilities.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.ObjectPool.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Options.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Primitives.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Extensions.WebEncoders.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Net.Http.Headers.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.Owin.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Buffers.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Memory.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Numerics.Vectors.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Newtonsoft.Json.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Net.Http.Formatting.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Helpers.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Http.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Http.WebHost.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Mvc.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Optimization.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.Razor.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.WebPages.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.WebPages.Deployment.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\System.Web.WebPages.Razor.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Antlr3.Runtime.pdb
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.CopyComplete
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\obj\Debug\IExpense_New.dll
+C:\Naman\IExpense_New\IExpense_New\IExpense_New\obj\Debug\IExpense_New.pdb
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\IExpense_New.dll.config
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\IExpense_New.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\IExpense_New.pdb
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\csc.exe
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\csc.exe.config
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\csc.rsp
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\csi.exe
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\csi.exe.config
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\csi.rsp
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.AppContext.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Collections.Immutable.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Console.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Globalization.Calendars.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.IO.Compression.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.IO.FileSystem.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Net.Http.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Net.Sockets.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Reflection.Metadata.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.ValueTuple.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XPath.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\vbc.exe
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\vbc.exe.config
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\vbc.rsp
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\VBCSCompiler.exe
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\roslyn\VBCSCompiler.exe.config
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\AntiXssLibrary.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Antlr3.Runtime.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\HtmlSanitizationLibrary.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Features.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.ObjectPool.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Options.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Primitives.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.WebEncoders.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Net.Http.Headers.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Owin.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Web.Infrastructure.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Win32.Registry.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Newtonsoft.Json.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Owin.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Buffers.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Collections.Immutable.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.ComponentModel.Annotations.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.IO.FileSystem.AccessControl.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Memory.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Net.Http.Formatting.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Numerics.Vectors.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Reflection.Metadata.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Security.AccessControl.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Security.Cryptography.Xml.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Security.Permissions.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Security.Principal.Windows.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Text.Encodings.Web.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Helpers.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Http.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Http.WebHost.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Mvc.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Optimization.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Razor.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.WebPages.Deployment.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.WebPages.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.WebPages.Razor.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\WebGrease.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\AntiXssLibrary.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\HtmlSanitizationLibrary.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Authentication.Core.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Extensions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.Http.Features.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.AspNetCore.WebUtilities.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.ObjectPool.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Options.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.Primitives.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Extensions.WebEncoders.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Net.Http.Headers.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.Owin.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Buffers.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Collections.Immutable.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.IO.FileSystem.AccessControl.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Memory.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Numerics.Vectors.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Reflection.Metadata.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Security.AccessControl.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Security.Principal.Windows.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Text.Encodings.Web.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Newtonsoft.Json.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Net.Http.Formatting.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Helpers.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Http.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Http.WebHost.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Mvc.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Optimization.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.Razor.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.WebPages.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.WebPages.Deployment.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\System.Web.WebPages.Razor.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Antlr3.Runtime.pdb
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.CoreCompileInputs.cache
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\obj\Debug\IExpense_New.csproj.CopyComplete
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\obj\Debug\IExpense_New.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\IExpense_New\IExpense_New\obj\Debug\IExpense_New.pdb

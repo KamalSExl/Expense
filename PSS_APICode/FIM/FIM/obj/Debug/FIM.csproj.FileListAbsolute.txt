@@ -1,0 +1,36 @@
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.dll.config
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.dll
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.pdb
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\Newtonsoft.Json.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Net.Http.Formatting.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.Http.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.Http.Cors.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.Http.WebHost.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\EntityFramework.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.Helpers.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.Mvc.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.Razor.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.WebPages.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.WebPages.Deployment.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\System.Web.WebPages.Razor.xml
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.AssemblyReference.cache
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.CoreCompileInputs.cache
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.CopyComplete
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.dll
+C:\Kamal\WEB API\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.pdb
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.dll.config
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.dll
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\bin\FIM.pdb
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.CoreCompileInputs.cache
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.CopyComplete
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.dll
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.pdb
+C:\Kamal\upgrade code\cor_gt_exl_inhs_inoc_pd_PSS\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.AssemblyReference.cache
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\bin\FIM.dll.config
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\bin\FIM.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\bin\FIM.pdb
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.AssemblyReference.cache
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.CoreCompileInputs.cache
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\obj\Debug\FIM.csproj.CopyComplete
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\obj\Debug\FIM.dll
+C:\Kamal\upgrade code\WEB API Upgraded code 4.7.2\PSS_APICode\FIM\FIM\obj\Debug\FIM.pdb
